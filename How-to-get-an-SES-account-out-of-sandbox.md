@@ -1,1 +1,1 @@
-1. Add the domain as verified identity.
+1. Add the domain as verified identity. [Setting up verified identities in AWS](https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc) 
