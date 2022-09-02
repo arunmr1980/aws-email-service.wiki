@@ -1,1 +1,1 @@
-Welcome to the aws-email-service wiki!
+1. Add the domain as verified identity.
