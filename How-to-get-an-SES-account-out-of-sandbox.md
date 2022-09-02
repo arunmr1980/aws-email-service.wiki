@@ -1,1 +1,2 @@
 1. Add the domain as verified identity. [Setting up verified identities in AWS](https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc) 
+2. Request production access from AWS. The request require a website URL and description of usecases for which this is used.
